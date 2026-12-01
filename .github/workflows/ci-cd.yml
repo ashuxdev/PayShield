@@ -234,3 +234,4 @@ jobs:
           echo "Deploying backend: ${{ env.REGISTRY }}/${{ env.IMAGE_PREFIX }}-backend:${{ github.sha }}"
           echo "Deploying frontend: ${{ env.REGISTRY }}/${{ env.IMAGE_PREFIX }}-frontend:${{ github.sha }}"
           echo "Configure your staging SSH/Kubernetes/ECS rollout step here using environment secrets."
+          echo "Deploying Database"
